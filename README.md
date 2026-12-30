@@ -1,4 +1,4 @@
-# BrandGuardKit: Amazon, Walmart & Google MAP Price Monitoring MCP
+# KnovaLabs
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-BrandGuardKit: Amazon, Walmart & Google MAP Price Monitoring MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://knovalabs.com/
+KnovaLabs builds software that helps businesses earn more, cut waste, and get time back. It offers solutions that automate price monitoring across Amazon, Walmart, and Google MAP, providing actionable insights to improve profitability and operational efficiency for retailers and brands.
+
+**Areas:** Software · Automation · Retail · Price Monitoring · API
+
+## KnovaLabs on APIs.io
+
+Everything profiled for KnovaLabs is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/knovalabs-com/](https://apis.io/providers/knovalabs-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [KnovaLabs Balance API](https://apis.io/apis/knovalabs-com/knovalabs-com-balance-api/) — The Balance API from KnovaLabs, for balance.
+- [KnovaLabs Diffs API](https://apis.io/apis/knovalabs-com/knovalabs-com-diffs-api/) — The Diffs API from KnovaLabs, for diffs.
+- [KnovaLabs Evidence API](https://apis.io/apis/knovalabs-com/knovalabs-com-evidence-api/) — The Evidence API from KnovaLabs, for evidence.
+- [KnovaLabs Feedback API](https://apis.io/apis/knovalabs-com/knovalabs-com-feedback-api/) — The Feedback API from KnovaLabs, for feedback.
+- [KnovaLabs Operations API](https://apis.io/apis/knovalabs-com/knovalabs-com-operations-api/) — The Operations API from KnovaLabs, for operations.
+- [KnovaLabs Pricing API](https://apis.io/apis/knovalabs-com/knovalabs-com-pricing-api/) — The Pricing API from KnovaLabs, for pricing.
+- [KnovaLabs Quote API](https://apis.io/apis/knovalabs-com/knovalabs-com-quote-api/) — The Quote API from KnovaLabs, for quote.
+- [KnovaLabs Scans API](https://apis.io/apis/knovalabs-com/knovalabs-com-scans-api/) — The Scans API from KnovaLabs, for scans.
+- [KnovaLabs Snapshots API](https://apis.io/apis/knovalabs-com/knovalabs-com-snapshots-api/) — The Snapshots API from KnovaLabs, for snapshots.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [KnovaLabs Agentic Access](https://apis.io/agentic-access/knovalabs-com/knovalabs-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Knovalabs Com Context](https://apis.io/jsonld/knovalabs-com/knovalabs-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [KnovaLabs API Rules](https://apis.io/rules/knovalabs-com/knovalabs-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [KnovaLabs Domain Security](https://apis.io/security/knovalabs-com/knovalabs-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://knovalabs.com/)
+- [Terms of service](https://knovalabs.com/terms)
+- [Privacy policy](https://knovalabs.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 34.4** — thin · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 49.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 6.3 |
+| Access clarity | 17.0 |
+
+**Agent readiness 56.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/knovalabs-com/](https://apis.io/providers/knovalabs-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for KnovaLabs: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/knovalabs-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
